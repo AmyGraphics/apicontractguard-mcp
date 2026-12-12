@@ -31,7 +31,6 @@ Start free — 10 requests/day, no signup, no card.
 
 Gumroad: https://amygraphics.gumroad.com/l/mcp-pro — $7.99 single or $14.99 all-access.
 
-Solana USDC:
 
 ```text
 8sDLX3okSV974wdjdeKhN9uWLZDr45DeGCJ28zgTLEdJ
